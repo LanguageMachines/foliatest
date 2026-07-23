@@ -35,12 +35,15 @@ Contents of this distribution:
 - Build system based on GNU Autotools
 
 Dependencies:
-To be able to succesfully build libfolia from source, you need the following dependencies:
+To be able to succesfully build foliatest from source, you need the following dependencies:
 - ticcutils (https://github.com/LanguageMachines/ticcutils)
 - libfolia (https://github.com/LanguageMachines/libfolia)
 - libicu-dev
 - libxml2-dev
 - A sane C++ build environment with autoconf, automake, autoconf-archive, make, gcc or clang, libtool, pkg-config
+
+IMPORTANT: To run foliatest, you also need to install foliapy and it's submodule
+folia-repo!
 
 To install ticcutils, libfolia and ucto, first consult whether your
 distribution's package manager has an up-to-date package.
